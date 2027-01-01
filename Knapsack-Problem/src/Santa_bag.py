@@ -10,7 +10,7 @@ from deap import base, creator, tools, algorithms
 import random
 import numpy
 
-# Parsing the JSON input to get the items ( Name, weight, value)
+# Parsing the JSON input to get the items (Name, value, weight)
 santa_bag_items_json = """
 [
     ["Toy Car", 500, 500],
@@ -24,7 +24,7 @@ santa_bag_items_json = """
     ["Tissues",15, 80],
     ["Phone",500, 200],
     ["Baseball Cap",100,70],
-    ["Toy Gub",140,200]
+    ["Toy Gun",140,200]
 ]
 """
 items = json.loads(santa_bag_items_json)

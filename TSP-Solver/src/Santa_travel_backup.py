@@ -47,13 +47,13 @@ RANDOM_SEED = 42
 IND_SIZE = len(distance_map)
 #the fitness function
 def evalTSP(individual):
-    #It's an array contains integers
+    #It's an array that contains integers
     individual_last = individual[-1] #last element
     individual_first = individual[0] #first element
     
-    distance = distance_map[individual_last][individual_first] #distance between the last and first becasuse Santa have to back to nort pole
+    distance = distance_map[individual_last][individual_first] #distance between the last and first because Santa has to get back to the North Pole
     
-    for gene1, gene2 in zip(individual[0:-1], individual[1:]): #loop throught in the all way
+    for gene1, gene2 in zip(individual[0:-1], individual[1:]): #loop through the whole way
         distance += distance_map[gene1][gene2]
     return distance, #return distance the smaller the better
 
@@ -73,7 +73,7 @@ def main():
     #single objective minimizing fitness named FitnessMin.
     creator.create("FitnessMin", base.Fitness, weights=(-1.0,))
 
-    #An invidual descritpion what equvalent of a chromosome. Each element (int) in array is a gene .
+    #An individual description, the equivalent of a chromosome. Each element (int) in array is a gene.
     creator.create("Individual", array.array, typecode='i', fitness=creator.FitnessMin)
 
     #A toolbox for evolution that contains the evolutionary operators.

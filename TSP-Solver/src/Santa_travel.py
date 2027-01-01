@@ -31,8 +31,7 @@ from pathlib import Path
 script_dir = os.path.dirname(os.path.realpath(__file__))
 
 # santaDistance*.json contains the distance map in list of list style in JSON format
-#json_path = os.path.join(script_dir, "../data/santaDistance01.json")
-json_path = os.path.join(script_dir, "../data/th.json")
+json_path = os.path.join(script_dir, "../data/santaDistance01.json")
 
 with open(json_path, "r") as tsp_data:
     distance_map = json.load(tsp_data)
@@ -85,7 +84,7 @@ def main():
     #single objective minimizing fitness named FitnessMin.
     creator.create("FitnessMin", base.Fitness, weights=(-1.0,))
 
-    #An invidual descritpion what equvalent of a chromosome. Each element (int) in array is a gene .
+    #An individual description, the equivalent of a chromosome. Each element (int) in array is a gene.
     creator.create("Individual", array.array, typecode='i', fitness=creator.FitnessMin)
 
     #A toolbox for evolution that contains the evolutionary operators.
