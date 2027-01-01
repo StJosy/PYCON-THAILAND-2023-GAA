@@ -31,7 +31,7 @@ items = json.loads(santa_bag_items_json)
 
 
 # Define the maximum weight the knapsack can hold
-max_weight = 1400 #maximum weight in kg
+max_weight = 1400 #maximum weight in grams
 
 # Genetic Algorithm constants
 POPULATION_SIZE = 50
